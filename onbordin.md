@@ -4,6 +4,7 @@
 - Docker
 - VS Code
 - Git
+- node
 
 > Adicione links oficiais de download conforme necessário.
 
