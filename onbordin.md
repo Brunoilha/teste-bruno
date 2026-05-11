@@ -13,6 +13,15 @@
    - `git clone <URL-do-projeto>`
 3. Acesse a pasta do projeto:
    - `cd <nome-do-projeto>`
+4.  add alterações:
+    - ` git add .`
+5. criar commit
+    - `git commit -m "descrição da alteração"`
+6. subir branch
+    - `git push -u origin feature/nome-feature`
+
+
+
 
 ## 3. Subir o ambiente local
 1. Inicie os containers:
